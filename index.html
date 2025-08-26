@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nile Book Author</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <!-- Materialize CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+<!-- FontAwesome (if needed for icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+      
+    <link rel="stylesheet" href="./nile.css">
+</head>
+<body>
+    <!--home-->
+    <header class="header">
+        <a href="#" class="logo"> <i class="fas fa-book-reader"></i>NILE BOOK AUTHOR</a>
+        <nav class="navbar">
+            <a href="#home">home</a>
+            <a href="#book">book</a>
+            <a href="#about">about</a>
+            <a href="#review">review</a>
+            <a href="#contact">contact</a>
+        </nav>
+        <div id="menu-btn" class="fas fa-bars"></div>
+      </header>
+      <section class="home" id="home">
+        <div class="slide-container">
+            <div class="slide active">
+                <div class="content">
+                    <span>Reading is self-care for your mind!</span>
+                    <a href="#" class="btn">read now</a>
+                </div>
+                <div class="img">
+                    <img src="./img/img1.jpg" alt="">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="content">
+                    <span>One book can change your life!</span>
+                    <a href="#" class="btn">read now</a>
+                </div>
+                <div class="img">
+                    <img src="./img/img2.jpg" alt="">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="content">
+                    <span>Books are silent mentors — always ready, never tired!</span>
+                    <a href="#" class="btn">read now</a>
+                </div>
+                <div class="img">
+                    <img src="./img/img3.jpg" alt="">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="content">
+                    <span>Every time you read, you upgrade your future</span>
+                    <a href="#" class="btn">read now</a>
+                </div>
+                <div class="img">
+                    <img src="./img/img4.jpg" alt="">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="content">
+                    <span>Five years from now, you'll be the result of what you read today</span>
+                    <a href="#" class="btn">read now</a>
+                </div>
+                <div class="img">
+                    <img src="./img/img5.jpg" alt="">
+                </div>
+            </div>
+        </div>
+        <div id="next-slide" class="fas fa-angle-right" onclick="next()"></div>
+        <div id="prev-slide" class="fas fa-angle-left" onclick="prev()"></div>
+    </section>
+
+    <section class="banner-container">
+        <div class="banner">
+            <img src="./img/self.jpg" alt="">
+            <div class="content">
+                <span>self development</span>
+                <a href="#" class="btn">read now</a>
+            </div>
+        </div>
+        <div class="banner">
+            <img src="./img/creativity.jpg" alt="" class="responsive-img materialboxed">
+            <div class="content">
+                <span>creativity and passion</span>
+                <a href="#" class="btn">read now</a>
+            </div>
+        </div>
+        <div class="banner">
+            <img src="./img/leadership.jpg" alt="">
+            <div class="content">
+                <span>leadership and influence</span>
+                <a href="#" class="btn">read now</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="heading">
+        <h1>POPULAR AUTHOR BIO</h1>
+    </div>
+    
+    <section class="container section">
+        <div class="row">
+            <div class="col s12 l6">
+                <img src="./athors/Dan Brown.jpg" alt="Dan Brown" class="responsive-img materialboxed">
+            </div>
+            <div class="col s12 l6">
+                <h2 class="black-text">Dan Brown</h2>
+                <p>Dan Brown is a master of mystery and thrillers, best known for his global bestseller The Da Vinci Code*. His novels skillfully blend art, history, science, and religion, keeping readers on the edge of their seats. With Robert Langdon as his iconic protagonist, Brown's books explore ancient secrets and hidden symbols, offering an unforgettable reading experience.</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col s12 l6 push-l6">
+                <img src="./athors/William Shakespeare.jpg" alt="William Shakespeare" class="responsive-img materialboxed">
+            </div>
+            <div class="col s12 l6 pull-l6">
+                <h3 class="black-text">William Shakespeare</h3>
+                <p>William Shakespeare, often regarded as the greatest writer in the English language, reshaped the world of drama and poetry. His timeless works like *Romeo and Juliet, Hamlet, and Macbeth continue to influence literature and theatre globally. With profound themes and poetic mastery, Shakespeare's legacy endures across centuries.</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col s12 l6">
+                <img src="./athors/Jane Austen.jpg" alt="Jane Austen" class="responsive-img materialboxed">
+            </div>
+            <div class="col s12 l6">
+                <h4 class="black-text">Jane Austen</h4>
+                <p>Jane Austen's novels capture the elegance and wit of 19th-century England. Known for works such as Pride and Prejudice* and Sense and Sensibility, Austen's sharp social commentary and brilliant characterization have earned her a permanent place in the literary canon. Her writing continues to inspire readers with its insight into love, manners, and society.</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col s12 l6 push-l6">
+                <img src="./athors/Leo Tolstoy.jpg" alt="Leo Tolstoy" class="responsive-img materialboxed">
+            </div>
+            <div class="col s12 l6 pull-l6">
+                <h5 class="black-text">Leo Tolstoy</h5>
+                <p>Leo Tolstoy, the Russian literary giant, is celebrated for epic novels like War and Peace* and Anna Karenina. His works explore deep philosophical and moral questions, portraying the complexity of human nature and the struggles of life and society. Tolstoy's powerful storytelling and emotional depth have made him a pillar of world literature.</p>
+            </div>
+        </div>
+    </section>
+     <section class="category">
+        <h1 class="title">self development <span>category</span> <a href="#">view all >>></a></h1>
+        <div class="box-container">
+            <a href="#" class="box">
+                <img src="./img/atomic habit.jpg" alt="">
+                <h3>atomic habit</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/7 habithighly.jpg" alt="">
+                <h3>the 7 habits of highly effective people</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/Think and Grow Rich.jpg" alt="">
+                <h3>think and grow rich</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/Deep Work_ Rules for Focused Success in a Distracted World.jpg" alt="">
+                <h3>deep work</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/the power of now.jpg" alt="">
+                <h3>the power of now</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/cant hurt me.jpg" alt="">
+                <h3>can't hurt me</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/mindset.jpg" alt="">
+                <h3>mindset</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/mindset.jpg" alt="">
+                <h3>Make Your Bed</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/essentialism.jpg" alt="">
+                <h3>Essentialism</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/slightbook.jpg" alt="">
+                <h3>The Slight Edge</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/eatthatfrog.jpg" alt="">
+                <h3>Eat That Frog!</h3>
+            </a>
+        </div>
+    </section>
+    <section class="category">
+        <h1 class="title">finance and wealth<span>category</span> <a href="#">view all >>></a></h1>
+        <div class="box-container">
+            <a href="#" class="box">
+                <img src="./img/Rich Dad Poor Dad.jpg" alt="">
+                <h3>Rich Dad Poor Dad</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/The Psychology of Mone.jpg" alt="">
+                <h3>The Psychology of Money</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/yourmoney.jpg" alt="">
+                <h3>Your Money or Your Life</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/themillion.jpg" alt="">
+                <h3>The Millionaire Next Door</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/iwill.jpg" alt="">
+                <h3>I Will Teach You to Be Rich</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/The Richest Man In Babylon.jpg" alt="">
+                <h3>The Richest Man in Babylon</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/mastergame.jpg" alt="">
+                <h3>Master the Game</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/unshakeable.jpg" alt="">
+                <h3>Unshakeable</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/onceupwall.jpg" alt="">
+                <h3>One Up on Wall Street</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/simplestpath.jpg" alt="">
+                <h3>The Simple Path to Wealth</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/brokemillennial.jpg" alt="">
+                <h3>Broke Millennia</h3>
+            </a>
+        </div>
+    </section>
+    <section class="category">
+        <h1 class="title">creativity and passion <span>category</span> <a href="#">view all >>></a></h1>
+        <div class="box-container">
+            <a href="#" class="box">
+                <img src="./img/steallikeartist.jpg" alt="">
+                <h3>Steal Like an Artist</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/Amazing! (1).jpg" alt="">
+                <h3>The War of Art</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/bigmagic.jpg" alt="">
+                <h3>Big Magic</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/theartsbook.jpg" alt="">
+                <h3>The Artist's Way</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/showyourwork.jpg" alt="">
+                <h3>Show Your Work!</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/creativityconfidence.jpg" alt="">
+                <h3>Creative Confidence</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/theartof.jpg" alt="">
+                <h3>The War of Art</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/keepgoing.jpg" alt="">
+                <h3>Keep Going</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/steering.jpg" alt="">
+                <h3>Steering by Starlight</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/birdbybird.jpg" alt="">
+                <h3>Bird by Bird</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/The Icarus Deception.jpg" alt="">
+                <h3>The Icarus Deception</h3>
+            </a>
+        </div>
+    </section>
+    <section class="category">
+        <h1 class="title">Leadership & Influence <span>category</span> <a href="#">view all >>></a></h1>
+        <div class="box-container">
+            <a href="#" class="box">
+                <img src="./imgs/howtowin.jpg" alt="">
+                <h3>How to Win Friends and Influence People</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/Leaders eat last.jpg" alt="">
+                <h3>Leaders Eat Last</h3>
+            </a>
+           
+            <a href="#" class="box">
+                <img src="./imgs/startwithwhy.jpg" alt="">
+                <h3>Start With Why</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/Dare to Lead.jpg" alt="">
+                <h3>Dare to Lead</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/Good to Great.jpg" alt="">
+                <h3>Good to Great</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/The 48 Laws of Power.jpg" alt="">
+                <h3>The 48 Laws of Power</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./img/Crucial Conversations.jpg" alt="">
+                <h3>Crucial Conversations</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/Extreme Ownership.jpg" alt="">
+                <h3>Extreme Ownership</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/Life and Work.jpg" alt="">
+                <h3>Life and Work</h3>
+            </a>
+            <a href="#" class="box">
+                <img src="./imgs/Multipliers.jpg" alt="">
+                <h3>Multipliers</h3>
+            </a>
+        </div>
+    </section>
+
+    <!--book-->
+    <section class="bookocean">
+        <h1 class="title">our <span>books</span> <a href="#">view all >>></a></h1>
+        <div class="box-container">
+            <div class="box">
+                <div class="icons">
+                    <a href="#" class="fas fa-book-open"></a>
+                    <a href="#" class="fas fa-book-reader"></a>
+                    <a href="#" class="fas fa-journal-whills"></a>
+                </div>
+                <div class="image">
+                    <img src="./img/atomic habit.jpg" alt="">
+                </div>
+                <div class="content">
+                    <h3>Atomic Habits</h3>
+                    <h3>Author: James Clear</h3>
+                    <h3>Year: 2018</h3>
+                    <h3>Learn how tiny changes lead to remarkable results through habit-building systems.</h3>
+                    <div class="price">~$12-$20</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <div class="icons">
+                    <a href="#" class="fas fa-book-open"></a>
+                    <a href="#" class="fas fa-book-reader"></a>
+                    <a href="#" class="fas fa-journal-whills"></a>
+                </div>
+                <div class="image">
+                    <img src="./img/7 habithighly.jpg" alt="">
+                </div>
+                <div class="content">
+                    <h3>The 7 Habits of Highly Effective People</h3>
+                    <h3>Author: Stephen R.Covey</h3>
+                    <h3>Year: 1989</h3>
+                    <h3>A classic on building character, responsibility, and lasting personal success.</h3>
+                    <div class="price">Price: ~$10-$18</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <div class="icons">
+                    <a href="#" class="fas fa-book-open"></a>
+                    <a href="#" class="fas fa-book-reader"></a>
+                    <a href="#" class="fas fa-journal-whills"></a>
+                </div>
+                <div class="image">
+                    <img src="./img/Think and Grow Rich.jpg" alt="">
+                </div>
+                <div class="content">
+                    <h3>Think and Grow Rich</h3>
+                    <h3>Author: Napoleon Hill</h3>
+                    <h3>Year: 1937</h3>
+                    <h3>One of the earliest and most influential books on personal wealth and mindset.</h3>
+                    <div class="price">~$7-$15</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <div class="icons">
+                    <a href="#" class="fas fa-book-open"></a>
+                    <a href="#" class="fas fa-book-reader"></a>
+                    <a href="#" class="fas fa-journal-whills"></a>
+                </div>
+                <div class="image">
+                    <img src="./imgs/howtowin.jpg" alt="">
+                </div>
+                <div class="content">
+                    <h3>How to Win Friends and Influence People</h3>
+                    <h3>Author: Dale Carnegie</h3>
+                    <h3>Year: 1936</h3>
+                    <h3>Classic advice on communication, empathy, and persuasion that still applies today.</h3>
+                    <div class="price">~$10-$17</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <div class="icons">
+                    <a href="#" class="fas fa-book-open"></a>
+                    <a href="#" class="fas fa-book-reader"></a>
+                    <a href="#" class="fas fa-journal-whills"></a>
+                </div>
+                <div class="image">
+                    <img src="./img/the power of now.jpg" alt="">
+                </div>
+                <div class="content">
+                    <h3>The Power of Now</h3>
+                    <h3>Author: Eckhart Tolle</h3>
+                    <h3>Year: 1997</h3>
+                    <h3>Spiritual and psychological insights on how to live fully in the present.</h3>
+                    <div class="price">~$11-$20</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <div class="icons">
+                    <a href="#" class="fas fa-book-open"></a>
+                    <a href="#" class="fas fa-book-reader"></a>
+                    <a href="#" class="fas fa-journal-whills"></a>
+                </div>
+                <div class="image">
+                    <img src="./imgs/startwithwhy.jpg" alt="">
+                </div>
+                <div class="content">
+                    <h3>Start With Why</h3>
+                    <h3>Author: Simon Sinek</h3>
+                    <h3>Year: 2009</h3>
+                    <h3>A powerful exploration of leadership through purpose and clarity.</h3>
+                    <div class="price">~$13-$20</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--about-->
+    <div class="heading">
+        <h1>About us</h1>
+    </div>
+    <section class="about" id="about">
+        <div class="img">
+            <img src="./imgs/books.jpg" alt="Our Book ocean">
+        </div>
+        <div class="content">
+            <span>Welcome to nile author book</span>
+            <h3>Stories Crafted with Purpose</h3>
+            <p>At Nile Author Books, we believe that every story has the power to inspire, educate, and transform. Our collection features thoughtfully written books that spark imagination, stir emotions, and share meaningful insights across genres — from timeless classics to modern voices that resonate with today's readers.</p>
+            <p>Founded in 2010, our journey began with a deep love for storytelling and a vision to connect authors with readers who crave authenticity and depth. Over the years, Nile has grown into a trusted platform for quality literature, guided by our passion for words and our commitment to publishing books that matter.</p>
+            <a href="#" class="btn">read more</a>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h1 class="title">our <span>gallery</span></h1>
+        <div class="box-container">
+            <div class="box">
+                <img src="./imgs/gallery1.jpg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-book-open"></a>
+                    <a href="#" class="fas fa-book-reader"></a>
+                    <a href="#" class="fas fa-journal-whills"></a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="./imgs/gallery2.jpg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-book-open"></a>
+                    <a href="#" class="fas fa-book-reader"></a>
+                    <a href="#" class="fas fa-journal-whills"></a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="./imgs/gallery3.jpg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-book-open"></a>
+                    <a href="#" class="fas fa-book-reader"></a>
+                    <a href="#" class="fas fa-journal-whills"></a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="./imgs/gallery4.jpg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-book-open"></a>
+                    <a href="#" class="fas fa-book-reader"></a>
+                    <a href="#" class="fas fa-journal-whills"></a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="./imgs/gallery5.jpg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-book-open"></a>
+                    <a href="#" class="fas fa-book-reader"></a>
+                    <a href="#" class="fas fa-journal-whills"></a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="./imgs/gallery6.jpg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-book-open"></a>
+                    <a href="#" class="fas fa-book-reader"></a>
+                    <a href="#" class="fas fa-journal-whills"></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--review-->
+    <section class="review" id="review">
+        <div class="box">
+            <div class="user">
+                <img src="./imgs/Sarah Johnson.jpg" alt="Reader 1">
+                <div class="info">
+                    <h3>Sarah Johnson</h3>
+                    <span>happy reader</span>
+                </div>
+            </div>
+            <p>Nile's books are a beautiful escape into rich storytelling. Every chapter kept me engaged and emotionally invested. A truly gifted author!</p>
+        </div>
+        <div class="box">
+            <div class="user">
+                <img src="./imgs/Michael Brown.jpg" alt="Reader 2">
+                <div class="info">
+                    <h3>Michael Brown</h3>
+                    <span>book enthusiast</span>
+                </div>
+            </div>
+            <p>I finished the novel in just two days. The characters felt so real, and the plot twists were unexpected yet meaningful. Highly recommended!</p>
+        </div>
+        <div class="box">
+            <div class="user">
+                <img src="./imgs/Emily Wilson.jpg" alt="Reader 3">
+                <div class="info">
+                    <h3>Emily Wilson</h3>
+                    <span>avid reader</span>
+                </div>
+            </div>
+            <p>Every book by Nile brings something new to the table. The writing is thoughtful, inspiring, and deeply moving. I can't wait for the next release!</p>
+        </div>
+        <div class="box">
+            <div class="user">
+                <img src="./imgs/David Thompson.jpg" alt="Reader 4">
+                <div class="info">
+                    <h3>David Thompson</h3>
+                    <span>literature lover</span>
+                </div>
+            </div>
+            <p>The messages in Nile's books stay with you long after you finish reading. Powerful storytelling with a heart. Truly unforgettable.</p>
+        </div>
+    </section>
+    
+    <!--contact-->
+    <div class="heading">
+        <h1>contact us</h1>
+    </div>
+    <section class="contact" id="contact">
+        <div class="icons-container">
+            <div class="icons">
+                <i class="fas fa-phone"></i>
+                <h3>our number</h3>
+                <p>+251 097 654 6533</p>
+                <p>+251 234 565 76</p>
+            </div>
+            <div class="icons">
+                <i class="fas fa-envelope"></i>
+                <h3>our email</h3>
+                <p>mileauthorbook@gmail.com</p>
+            </div>
+            <div class="icons">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>our address</h3>
+                <p>123 Sweet Street, Jimma, Ethiopia</p>
+            </div>
+        </div>
+        <div class="row">
+            <form action="">
+                <h3>get in touch</h3>
+                <div class="inputBox">
+                    <input type="text" placeholder="enter your name" class="box">
+                    <input type="text" placeholder="enter your email" class="box">
+                </div>
+                <div class="inputBox">
+                    <input type="text" placeholder="enter your number" class="box">
+                    <input type="text" placeholder="enter your subject" class="box">
+                </div>
+                <textarea placeholder="your message" cols="30" rows="10"></textarea>
+                <input type="submit" value="send message" class="btn">
+            </form>
+        </div>
+    </section>
+
+    <div class="space"></div>
+
+    <section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>quick links</h3>
+                <a href="#"><i class="fas fa-arrow-right"></i>home</a>
+                <a href="#"><i class="fas fa-arrow-right"></i>book</a>
+                <a href="#"><i class="fas fa-arrow-right"></i>about</a>
+                <a href="#"><i class="fas fa-arrow-right"></i>review</a>
+                <a href="#"><i class="fas fa-arrow-right"></i>contact</a>
+            </div>
+            <div class="box">
+                <h3>extra links</h3>
+                <a href="#"><i class="fas fa-arrow-right"></i>my order</a>
+                <a href="#"><i class="fas fa-arrow-right"></i>my favorite</a>
+                <a href="#"><i class="fas fa-arrow-right"></i>my wishlist</a>
+                <a href="#"><i class="fas fa-arrow-right"></i>my account</a>
+                <a href="#"><i class="fas fa-arrow-right"></i>terms or use</a>
+            </div>
+            <div class="box">
+                <h3>newsletter</h3>
+                <p>subscribe for latest updates</p>
+                <form action="">
+                    <input type="email" placeholder="enter your email address">
+                    <input type="submit" value="subscribe" class="btn">
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="credit">created by nile author book|| all rights reserved © 2025</section>
+     <!-- Materialize JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="./nile.js"></script>
+</body>
+</html>
