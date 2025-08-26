@@ -1,9 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;600&display=swap');
 
 :root {
-    --blue: #05078d;
-    --light-blue: #2f0b85;
-    --cream: #4959be;
+    --blue: #6e5335;
+    --light-blue:#e6c199 ;
+    --cream: #503821;
    
 }
 
@@ -46,7 +46,7 @@ section {
 .heading h1 {
     color: #fff;
     font-size: 4rem;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    text-shadow: 2px 2px 4px rgba(29, 26, 26, 0.5);
 }
 
 .title {
